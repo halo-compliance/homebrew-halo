@@ -1,26 +1,26 @@
 class Halo < Formula
   desc "Halo compliance platform CLI"
   homepage "https://github.com/halo-compliance/cli"
-  version "0.69.4"
+  version "0.70.0"
   license "UNLICENSED"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://halo-compliance-cli-releases.s3.us-east-1.amazonaws.com/0.69.4/halo_darwin_arm64.tar.gz"
-      sha256 "8f0d39675e35fc1c989f824f56c8c3b1d8c0e92944803d65dc849bb10a1cf793"
+      url "https://halo-compliance-cli-releases.s3.us-east-1.amazonaws.com/0.70.0/halo_darwin_arm64.tar.gz"
+      sha256 "8267b95ffcb34a4bcfbabb08cef7f3b12f09732fd55149bb83c92b2d2e195ce4"
     else
-      url "https://halo-compliance-cli-releases.s3.us-east-1.amazonaws.com/0.69.4/halo_darwin_amd64.tar.gz"
-      sha256 "f366e0603ec5a3bbd5a0139ffc748a61d43a60f0030f30c5cd116cc5294e606d"
+      url "https://halo-compliance-cli-releases.s3.us-east-1.amazonaws.com/0.70.0/halo_darwin_amd64.tar.gz"
+      sha256 "176203d52abfd631c578f6033d589a2ec7bebeda643e27c9bc4f9ead31a9dcca"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://halo-compliance-cli-releases.s3.us-east-1.amazonaws.com/0.69.4/halo_linux_arm64.tar.gz"
-      sha256 "94f975eb0b3fdab6711c989d2cfb6cb9aedd91dcdd380497ed470904b9c7a83b"
+      url "https://halo-compliance-cli-releases.s3.us-east-1.amazonaws.com/0.70.0/halo_linux_arm64.tar.gz"
+      sha256 "756c4d4b064b0c66c768f8277d03421e98a3b2441fe94928c257cef1895b52fa"
     else
-      url "https://halo-compliance-cli-releases.s3.us-east-1.amazonaws.com/0.69.4/halo_linux_amd64.tar.gz"
-      sha256 "3beda7ede479846a3e695e8aefbbf27088cd6c91915f6a160ac5f48fdd06ac1d"
+      url "https://halo-compliance-cli-releases.s3.us-east-1.amazonaws.com/0.70.0/halo_linux_amd64.tar.gz"
+      sha256 "72803b2d2fe244276511a2d6b1186a95dd42541cf46444b8a6b455ba56ea3d93"
     end
   end
 
